@@ -4,6 +4,5 @@ This wiki provides step by step procedure for deploying Red Hat OpenShift 4.17 u
 ## Components 
 * Red Hat OpenShift (3 nodes environment - combination of masters and workers)
 * Networking - IPv4 on OVN
-* LoadBalancer - MetalLB
-* Persistent Storage - NFS and LVM
+* Persistent Storage - LVMCluster
 
